@@ -36,19 +36,19 @@
 |tblScholarReason| Bobbi,Kitchen,etc
 |tblT-shirts| list of sizes
 
-## member/camp data
+## Member & Camp data
 
 | Name | Type  | 
 |---|---|
 |tblMemUnit| The ROOT of the db, everything is keyed off this field. "family name" and address, homephone, membertype, memberyear, current, newsletter flags
-|tblPerson|people (keyed to memunit. primary flag, person's contact into, public or not)
-|tblRegForm|Half of the Registration form info - keyed to memunit. Camp stuff... housing pref, payment info
-|tblCamper |Other half of the Registrtion form info.  Keyed to regform.  Has other half of registration info.
+|tblPerson|^-- people (keyed to **MemUnit**. primary flag, person's contact into, public or not)
+|tblRegForm|^-- Half of the Registration form info - keyed to **MemUnit**. Camp stuff... housing pref, payment info
+|tblCamper |^------ Other half of the Registration form info.  Keyed to **RegForm**.  Has other half of registration info.
 
        
 ## payment data
 | Name | Type  | 
 |---|---|
-|tblPayments| Keyed to both MemUnit and Regform
+|tblPayments| Keyed to both **MemUnit** and **Regform**
 |tblDepositOperations| not used?
 
