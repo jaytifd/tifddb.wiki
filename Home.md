@@ -1,7 +1,7 @@
 # TIFD DB App features
 
 ## Admin interface
-* Edit all db tables with constants (housing choices, payments, shirt sizes, camp costs, etc)
+* Edit all db tables with constants (list of cabins, prices, shirt sizes, etc)
 * Edit the generic camp registration email with WYSIWYG editor
 * Replicate the interface used for recording payments
 * Allow registrar to change addresses, camp registration fields, etc
