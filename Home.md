@@ -1,25 +1,28 @@
 # TIFD DB App features
 
 ## Admin interface
-* Edit db tables (housing choices, payments, shirt sizes, camp costs, etc)
-* Edit the camp registration email
-* provide the interface used for recording payments
-    #### Admin interface registration pipeline    
-    * Approve camp registrations
-    * detect if a regform contains a new address
-    * deal with accidental address changes or typos (leaving out "street" for example)
-    * deal person who was part of memunit now has own address (child moves out and gets new address. )
-    * When approving camp registrations have an option to create a new memunit from the registration
+* Edit all db tables with constants (housing choices, payments, shirt sizes, camp costs, etc)
+* Edit the generic camp registration email with WYSIWYG editor
+* Replicate the interface used for recording payments
+* Allow registrar to change addresses, camp registration fields, etc
 
 ## Registration form
 * People should be able to register and pay online.  
 * Registrations should go into some kind of approval queue (similar to current process)
 * When payment is verified and housing picked registration is _approved_ (likely just a field flips in the db)
-* Should approved automatically send camper(s) a camp welcome email
+* After approval send camper(s) a camp welcome email
+
+    #### Registration pipeline features
+    * Review and approve a list of pending camp registrations
+    * fix any obvious errors in regform
+    * detect if a regform contains a new address (i.e. need to create a new "memunit" field for this camper)
+    * new address detection should be good enough to deal with accidental address changes or typos (leaving out "street" for example)
+    * deal person who was part of memunit now has own address (child moves out and gets new address. )
+    * When approving camp registrations have an option to create a new memunit from the registration
 
 
 ## Other
-* At-camp check-in interface -- let people check themselves in via ipad?
+* Easy At-camp check-in interface.  Possobly let people check themselves in via ipad?
 * Provide a means for people to create accounts and pull in info from last year
 
 
