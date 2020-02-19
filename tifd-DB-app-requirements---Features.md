@@ -31,13 +31,13 @@
 * tblScholarReason
 * tblT-shirts
 
-##member/camp data
+## member/camp data
 
 * tblPerson
 * tblRegForm
 * tblCamper
 * tblMemUnit
        
-##payment data
+## payment data
 * tblDepositOperations  <---- not used?
 * tblPayments
