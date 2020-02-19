@@ -5,6 +5,8 @@
 * Edit the camp registration email
 * Approve camp registrations
 * provide the interface used for recording payments
+* deal with address changes
+* what happens when (for example) child moves out and gets new address
 
 ## Registration form
 * People should be able to register and pay online.  
