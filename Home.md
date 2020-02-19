@@ -20,7 +20,15 @@
     * deal person who was part of memunit now has own address (child moves out and gets new address. )
     * When approving camp registrations have an option to create a new memunit from the registration
 
-
+## Reports
+* Generate a "mailing label" list for mailing out newsletters
+* Camp reports 
+    * Housing report
+    * Diets
+    * Camp Roster
+    * Musicians
+    * Name Badges
+* [Deposit Slip Stuff?](https://i.imgur.com/TPitPQc.png)
 ## Other
 * Easy At-camp check-in interface.  Possobly let people check themselves in via ipad?
 * Provide a means for people to create accounts and pull in info from last year
