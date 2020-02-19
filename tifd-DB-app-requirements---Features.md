@@ -20,25 +20,24 @@
 # Current DB tables
 
 ## Constants
-tblAgeCategories
-tblConstantsCamp
-tblHelp                <---- not used?
-tblHousingChoices
-tblHousingRooms
-tblHousingType
-tblMembershipType
-tblConstantsMembership  <--- not used?
-
-tblScholarReason
-tblT-shirts
+* tblAgeCategories
+* tblConstantsCamp
+* tblHelp                <---- not used?
+* tblHousingChoices
+* tblHousingRooms
+* tblHousingType
+* tblMembershipType
+* tblConstantsMembership  <--- not used?
+* tblScholarReason
+* tblT-shirts
 
 ##member/camp data
 
-tblPerson
-tblRegForm
-tblCamper
-tblMemUnit
+* tblPerson
+* tblRegForm
+* tblCamper
+* tblMemUnit
        
 ##payment data
-tblDepositOperations  <---- not used?
-tblPayments
+* tblDepositOperations  <---- not used?
+* tblPayments
