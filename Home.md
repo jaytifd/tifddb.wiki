@@ -4,13 +4,11 @@
 * Edit db tables (housing choices, payments, shirt sizes, camp costs, etc)
 * Edit the camp registration email
 * provide the interface used for recording payments
-
-
-### Admin interface registration pipeline
-* Approve camp registrations
-* deal with address changes
-** what happens when (for example) child moves out and gets new address
-** When approving camp registrations have an option to create a new memunit from the registration
+    #### Admin interface registration pipeline    
+    * Approve camp registrations
+    * deal with address changes
+    * what happens when (for example) child moves out and gets new address
+    * When approving camp registrations have an option to create a new memunit from the registration
 
 ## Registration form
 * People should be able to register and pay online.  
