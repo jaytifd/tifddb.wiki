@@ -1,1 +1,57 @@
-Welcome to the tifddb wiki!
+# TIFD DB App features
+
+## Admin interface
+* Edit db tables (housing choices, payments, shirt sizes, camp costs, etc)
+* Edit the camp registration email
+* Approve camp registrations
+* provide the interface used for recording payments
+* deal with address changes
+* what happens when (for example) child moves out and gets new address
+
+## Registration form
+* People should be able to register and pay online.  
+* Registrations should go into some kind of approval queue (similar to current process)
+* When payment is verified registration is approved (likely just a field flips from status=pending to status=approved
+* Send camper(s) a camp welcome email
+
+
+## Other
+* At-camp check-in interface -- let people check themselves in via ipad?
+* Provide a means for people to create accounts and pull in info from last year
+
+
+# Current DB tables
+
+[More info on the DB tables](https://raw.githubusercontent.com/jaytifd/tifddb/master/camptables.txt)
+
+## Constants
+
+| Name | Notes  | 
+|---|---|
+|tblAgeCategories|Eliminate and calulate from DOB
+|  tblConstantsCamp | Prices for camp  | 
+|tblHelp | Empty? |
+| tblHousingChoices| What kind of Dorm/PrivateCabin/etc |
+|tblHousingRooms | Cabin / room number|
+|tblHousingType | Dorm/PrivateCabin/PrivateRoom|
+|tblMembershipType | REG/FAM/LIFETIME,etc|
+|tblConstantsMembership | Empty?|
+|tblScholarReason| Bobbi,Kitchen,etc
+|tblT-shirts| list of sizes
+
+## Member & Camp data
+
+| Name | Type  | 
+|---|---|
+|tblMemUnit| The ROOT of the db, everything is keyed off this field. "family name" and address, homephone, membertype, memberyear, current, newsletter flags
+|tblPerson|^-- people (keyed to **MemUnit**. primary flag, person's contact into, public or not)
+|tblRegForm|^-- Half of the Registration form info - keyed to **MemUnit**. Camp stuff... housing pref, payment info
+|tblCamper |       &nbsp;&nbsp;&nbsp; ^--- Other half of the Registration form info.  Keyed to **RegForm**.  Has other half of registration info.
+
+       
+## payment data
+| Name | Type  | 
+|---|---|
+|tblPayments| Keyed to both **MemUnit** and **Regform**.  MemID and RegID are never NULL, but sometimes RegID is "0".  I assume that means that payments received via a registration form get tied to the RegID and linked to MemID.  Payments accepted for just membership don't have a RegID.
+|tblDepositOperations| not used?
+
