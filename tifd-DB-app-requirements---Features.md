@@ -19,25 +19,36 @@
 
 # Current DB tables
 
+[More info on the DB tables](https://raw.githubusercontent.com/jaytifd/tifddb/master/camptables.txt)
+
 ## Constants
-* tblAgeCategories
-* tblConstantsCamp
-* tblHelp                <---- not used?
-* tblHousingChoices
-* tblHousingRooms
-* tblHousingType
-* tblMembershipType
-* tblConstantsMembership  <--- not used?
-* tblScholarReason
-* tblT-shirts
+
+| Name | Notes  | 
+|---|---|
+|tblAgeCategories|Eliminate and calulate from DOB
+|  tblConstantsCamp | Prices for camp  | 
+|tblHelp | Empty? |
+| tblHousingChoices| What kind of Dorm/PrivateCabin/etc |
+|tblHousingRooms | Cabin / room number|
+|tblHousingType | Dorm/PrivateCabin/PrivateRoom|
+|tblMembershipType | REG/FAM/LIFETIME,etc|
+|tblConstantsMembership | Empty?|
+|tblScholarReason| Bobbi,Kitchen,etc
+|tblT-shirts| list of sizes
 
 ## member/camp data
 
-* tblPerson
-* tblRegForm
-* tblCamper
-* tblMemUnit
+| Name | Type  | 
+|---|---|
+|tblMemUnit| The ROOT of the db, everything is keyed off this field. "family name" and address, homephone, membertype, memberyear, current, newsletter flags
+|tblPerson|people (keyed to memunit. primary flag, person's contact into, public or not)
+|tblRegForm|Half of the Registration form info - keyed to memunit. Camp stuff... housing pref, payment info
+|tblCamper |Other half of the Registrtion form info.  Keyed to regform.  Has other half of registration info.
+
        
 ## payment data
-* tblDepositOperations  <---- not used?
-* tblPayments
+| Name | Type  | 
+|---|---|
+|tblPayments| Keyed to both MemUnit and Regform
+|tblDepositOperations| not used?
+
