@@ -49,6 +49,6 @@
 ## payment data
 | Name | Type  | 
 |---|---|
-|tblPayments| Keyed to both **MemUnit** and **Regform**
+|tblPayments| Keyed to both **MemUnit** and **Regform**.  MemID and RegID are never NULL, but sometimes RegID is "0".  I assume that means that payments received via a registration form get tied to the RegID and linked to MemID.  Payments accepted for just membership don't have a RegID.
 |tblDepositOperations| not used?
 
