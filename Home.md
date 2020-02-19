@@ -6,8 +6,9 @@
 * provide the interface used for recording payments
     #### Admin interface registration pipeline    
     * Approve camp registrations
-    * deal with address changes
-    * what happens when (for example) child moves out and gets new address
+    * detect if a regform contains a new address
+    * deal with accidental address changes or typos (leaving out "street" for example)
+    * deal person who was part of memunit now has own address (child moves out and gets new address. )
     * When approving camp registrations have an option to create a new memunit from the registration
 
 ## Registration form
