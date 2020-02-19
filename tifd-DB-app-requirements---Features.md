@@ -43,7 +43,7 @@
 |tblMemUnit| The ROOT of the db, everything is keyed off this field. "family name" and address, homephone, membertype, memberyear, current, newsletter flags
 |tblPerson|^-- people (keyed to **MemUnit**. primary flag, person's contact into, public or not)
 |tblRegForm|^-- Half of the Registration form info - keyed to **MemUnit**. Camp stuff... housing pref, payment info
-|tblCamper |^------ Other half of the Registration form info.  Keyed to **RegForm**.  Has other half of registration info.
+|tblCamper |       &nbsp;&nbsp;&nbsp; ^--- Other half of the Registration form info.  Keyed to **RegForm**.  Has other half of registration info.
 
        
 ## payment data
