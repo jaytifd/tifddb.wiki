@@ -1,4 +1,5 @@
-App views
+# TIFD DB App features
+
 ## Admin interface
 * Edit db tables (housing choices, payments, shirt sizes, camp costs, etc)
 * Edit the camp registration email
