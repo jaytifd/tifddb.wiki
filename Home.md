@@ -14,8 +14,8 @@
 ## Registration form
 * People should be able to register and pay online.  
 * Registrations should go into some kind of approval queue (similar to current process)
-* When payment is verified registration is approved (likely just a field flips from status=pending to status=approved
-* Send camper(s) a camp welcome email
+* When payment is verified and housing picked registration is _approved_ (likely just a field flips in the db)
+* Should approved automatically send camper(s) a camp welcome email
 
 
 ## Other
