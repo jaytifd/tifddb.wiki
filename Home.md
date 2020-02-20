@@ -33,6 +33,8 @@
 * Easy At-camp check-in interface.  Possobly let people check themselves in via ipad?
 * Provide a means for people to create accounts and pull in info from last year
 
+# TODO
+* investigate membership_memunit.flags field
 
 # Current DB tables
 
