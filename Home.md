@@ -12,13 +12,15 @@
 * When payment is verified and housing picked registration is _approved_ (likely just a field flips in the db)
 * After approval send camper(s) a camp welcome email
 
-    #### Registration pipeline features
+## Registrar view
     * Review and approve a list of pending camp registrations
     * fix any obvious errors in regform
     * detect if a regform contains a new address (i.e. need to create a new "memunit" field for this camper)
     * new address detection should be good enough to deal with accidental address changes or typos (leaving out "street" for example)
     * deal person who was part of memunit now has own address (child moves out and gets new address. )
     * When approving camp registrations have an option to create a new memunit from the registration
+    * display prior years' registration
+
 
 ## Reports
 * Generate a "mailing label" list for mailing out newsletters
