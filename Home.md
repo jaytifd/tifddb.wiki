@@ -36,7 +36,9 @@
 # TODO
 * investigate membership_memunit.flags field
 * simplify membership_person.age, membership_person.agecategory, membership_person.dateofbirth - eliminate everything except dob but make sure not reports are using agecategory or age
+* agecategory is more like member status - contains strings like "deceased" and "inactive"
 * simply the regform/camper tables
+
 
 # Current DB tables
 
