@@ -41,7 +41,10 @@
 * agecategory is more like member status - contains strings like "deceased" and "inactive"
 * simply the regform/camper tables
 * do something about old/historical options - for example "Private room" housing pref which is still tied to old registrations.
-* fix the stupid bug with the camp roster publishing kids' phone numbers
+* fix the stupid bug with the camp roster publishing kids' phone numbers.
+    memunit has a "home phone field"
+    but only in the person table is there an option to not publish contact info
+    so what happens with home phone when person1 from family1 chooses publish and person2 chooses don't publish?
 
 
 # Current DB tables
