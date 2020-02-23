@@ -11,6 +11,8 @@
 * Registrations should go into some kind of approval queue (similar to current process)
 * When payment is verified and housing picked registration is _approved_ (likely just a field flips in the db)
 * After approval send camper(s) a camp welcome email
+* improve phone number collection
+* improve diet categories (vegan/vegetarian)
 
 ## Registrar view
     * Review and approve a list of pending camp registrations
